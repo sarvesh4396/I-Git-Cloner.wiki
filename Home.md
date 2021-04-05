@@ -17,6 +17,13 @@ Welcome to the I-Git-Cloner wiki!
 * [Only Statistics](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Only-Statistics)
 * [Wayback Profiles](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Wayback-Profiles)
 
+### Output
+
+* [Initial Command](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Initial-Command)
+* [Repsitories cloning](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Repsitories-Cloning)
+* [Generating stats](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Generating-stats)
+
+
 ### Guidelines
 
 * [Reporting bugs](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Guidelines#Reporting-bugs)
