@@ -5,3 +5,14 @@ Welcome to the I-Git-Cloner wiki!
 * [Operating Systems](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Compatibility#Operating-Systems)
 * [Colours](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Compatibility#Colours)
 * [Dependencies](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Compatibility#Dependencies)
+
+### Usage
+
+* [Usernames of account](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Usernames-of-account)
+* [Specify Graph Format](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Specify-Graph-Format)
+* [Specify output directory](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Specify-output-directory)
+* [Search topics](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Search-topics)
+* [Specify number of repositories](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Specify-number-of-repositories)
+* [Statistics](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Statistics)
+* [Only Statistics](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Only-Statistics)
+* [Wayback Profiles](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Wayback-Profiles)
