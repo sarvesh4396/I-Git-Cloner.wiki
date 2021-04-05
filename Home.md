@@ -16,3 +16,8 @@ Welcome to the I-Git-Cloner wiki!
 * [Statistics](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Statistics)
 * [Only Statistics](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Only-Statistics)
 * [Wayback Profiles](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Usage#Wayback-Profiles)
+
+### Guidelines
+
+* [Reporting bugs](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Guidelines#Reporting-bugs)
+* [Submitting pull requests](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Guidelines#Submitting-pull-requests)
