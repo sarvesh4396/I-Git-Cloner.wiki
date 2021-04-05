@@ -20,7 +20,7 @@ Welcome to the I-Git-Cloner wiki!
 ### Output
 
 * [Initial Command](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Initial-Command)
-* [Repsitories Cloning](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Repsitories-Cloning)
+* [Repositories Cloning](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Repsoitories-Cloning)
 * [Generating Stats](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Output#Generating-Stats)
 
 
