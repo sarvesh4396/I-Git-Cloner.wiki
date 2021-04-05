@@ -6,7 +6,7 @@ I-Git-Cloner is fully compatible with Python versions  3.7 and above at present.
 
 #### Operating Systems
 
-I-Git-Cloner has been tested Linux(Debian), [Termux](https://termux.com/), Windows 10 and works as expected. Feel free to report any bugs you encounter.
+I-Git-Cloner has been tested Linux(Debian), Windows 10, and works as expected. Feel free to report any bugs you encounter.
 
 #### Colors
 
@@ -19,4 +19,4 @@ Most of the time Mac & Windows don't support ANSI escape sequences but it worked
 *   plotly
 *   kaleido
 
-Rest of the python libraries used by I-Git-Cloner are standard libraries which come preinstalled with a python interpreter.
+The rest of the python libraries used by I-Git-Cloner are standard libraries that come preinstalled with a python interpreter.
