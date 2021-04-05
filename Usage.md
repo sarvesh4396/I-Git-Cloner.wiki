@@ -1,4 +1,14 @@
 # Usage
+    usage: clone.py [options]
+
+       -n   --names              username
+       -g   --graph              graph format (default bar)
+       -o   --output             cloning path
+       -t   --topics             topics to search
+       -trl --rep_limit          search repository limit (default 30)
+       --stats                   stats of particular profile.
+       --onlystats               only stats of a profile.
+       --wayback                 fetch profiles from searched topic repositries
 
 ### Usernames of account
 Option: `-n` or `--names`
@@ -35,7 +45,7 @@ Pass a topic or list of topics separated by commas(,).
 
 
 ### Specify number of repositories
-Option: `-trl` **|** Default: `30`
+Option: `-trl` or `--rep_limit ` **|** Default: `30`
 
 Specify the number of repositories it should search with a topic.
 Keep the limit under 90 for better and problem-free results.
