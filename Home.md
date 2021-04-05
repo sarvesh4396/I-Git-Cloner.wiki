@@ -27,4 +27,4 @@ Welcome to the I-Git-Cloner wiki!
 ### Guidelines
 
 * [Reporting bugs](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Guidelines#Reporting-bugs)
-* [Submitting pull requests](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Guidelines#Submitting-pull-requests)
+* [Submitting pull requests](https://github.com/sarvesh4396/I-Git-Cloner/wiki/Guidelines#Pull-Requests)
