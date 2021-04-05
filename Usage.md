@@ -74,6 +74,14 @@ It should come in handy when your goal is to get statistics.
 `python clone.py -t topic1,topic2 --onlystats`
 
 
+### **Notes**
+
+Stats are stored in the directory :
+
+`stats username` or
+`stats topic name`
+
+
 ### Wayback Profiles
 Option: `--wayback` **|** Default: `False`
 
